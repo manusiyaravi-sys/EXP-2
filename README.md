@@ -63,7 +63,9 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 <img width="1043" height="1600" alt="image" src="https://github.com/user-attachments/assets/82638d1e-fd09-4be7-89c2-d7fba3ae8261" />
 
 <img width="1146" height="1598" alt="image" src="https://github.com/user-attachments/assets/8773e6b1-5635-4338-922c-d07a801742da" />
+<img width="1220" height="1535" alt="image" src="https://github.com/user-attachments/assets/86bb3ab9-eac1-4196-9f71-ba12ff5e6cca" />
 
+<img width="1108" height="1600" alt="WhatsApp Image 2026-12-08 at 8 14 43 AM" src="https://github.com/user-attachments/assets/0bdb9b07-14df-457f-b31f-8c610a20aa4f" />
 
 
 ## RESULT
